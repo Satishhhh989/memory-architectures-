@@ -1,0 +1,25 @@
+# Use `pip install .` or `pip install -e .[dev]` to install dependencies from pyproject.toml
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+sqlalchemy>=2.0.29
+psycopg2-binary>=2.9.9
+redis>=5.0.3
+qdrant-client>=1.8.2
+neo4j>=5.19.0
+sentence-transformers>=2.6.1
+langchain>=0.1.14
+llama-index>=0.10.27
+pandas>=2.2.1
+numpy>=1.26.4
+scikit-learn>=1.4.1.post1
+plotly>=5.20.0
+matplotlib>=3.8.4
+pytest>=8.1.1
+pytest-cov>=5.0.0
+pytest-asyncio>=0.23.6
+ruff>=0.3.5
+black>=24.3.0
+mypy>=1.9.0
+pre-commit>=3.7.0
